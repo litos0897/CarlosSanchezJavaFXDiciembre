@@ -17,17 +17,12 @@ public class MainLayoutController implements NavigationAware {
     }
 
     @Override
-    public void setNavigationManager(NavigationManager manager) {
-        this.navigationManager = manager;
+    public void setNavigationManager(NavigationManager manager){
+        this.navigationManager=manager;
     }
 
     @FXML
-    private void onCerrarSesion() {
+    private void onCerrarSesion(){
         navigationManager.navegarA(ViewType.LOGIN);
-    }
-
-    @FXML
-    private void onEntrar() {
-        navigationManager.navegarA(ViewType.BIENVENIDO);
     }
 }
