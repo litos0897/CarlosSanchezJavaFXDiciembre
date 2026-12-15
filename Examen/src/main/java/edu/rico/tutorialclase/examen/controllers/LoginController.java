@@ -2,6 +2,8 @@ package edu.rico.tutorialclase.examen.controllers;
 
 import edu.rico.tutorialclase.examen.navigation.NavigationAware;
 import edu.rico.tutorialclase.examen.navigation.NavigationManager;
+import edu.rico.tutorialclase.examen.navigation.ViewType;
+import javafx.fxml.FXML;
 
 public class LoginController implements NavigationAware {
 
@@ -10,6 +12,11 @@ public class LoginController implements NavigationAware {
     @Override
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
+    }
+
+    @FXML
+    private void onEntrar(){
+
     }
 
 }

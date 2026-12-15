@@ -13,4 +13,9 @@ public class MainLayoutController implements NavigationAware {
     public MainLayoutController(BorderPane layoutPrincipal) {
         this.layoutPrincipal = layoutPrincipal;
     }
+
+    @Override
+    public void setNavigationManager(NavigationManager manager){
+        this.navigationManager=manager;
+    }
 }
