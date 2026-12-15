@@ -12,9 +12,12 @@
       fx:controller="edu.rico.tutorialclase.examen.controllers.LoginController"
       spacing="10" alignment="CENTER">
     <padding>
-        <Insets top="10" left="10" right="10" bott
+        <Insets top="10" left="10" right="10" bottom="10"/>
     </padding>
-
+    <TextField text="Usuario"/>
+    <PasswordField text="Contraseña"/>
+    <Button text="Entrar" onAction="#onEntrar"/>
+    <Label text="Mensajes"/>
 </VBox>
 
 
