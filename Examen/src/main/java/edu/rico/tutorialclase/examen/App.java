@@ -2,8 +2,10 @@ package edu.rico.tutorialclase.examen;
 
 import edu.rico.tutorialclase.examen.controllers.MainLayoutController;
 import edu.rico.tutorialclase.examen.navigation.NavigationManager;
+import edu.rico.tutorialclase.examen.navigation.ViewType;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
 import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
 
@@ -17,9 +19,15 @@ public class App extends Application {
         BorderPane raiz = loader.load();
 
         MainLayoutController mainController = loader.getController();
-        mainController
+        NavigationManager manager=new NavigationManager(raiz, stage);
+        mainController.setNavigationManager(manager);
+
+        manager.navegarA(ViewType.LOGIN);
 
 
+        Scene scene =new Scene(raiz, 400, 600);
+        stage.setScene(scene);
+        stage.show();
     }
 }
 

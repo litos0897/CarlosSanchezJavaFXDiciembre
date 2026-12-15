@@ -3,7 +3,7 @@ package edu.rico.tutorialclase.examen.navigation;
 public enum ViewType {
 
     LOGIN("login-view.fxml", "Login"),
-    BIENVENIDA("bienvenida-view.fxml", "Bienvenida");
+    BIENVENIDO("bienvenida-view.fxml", "Bienvenida");
 
     private final String BASE_VISTAS="/edu/rico/tutorialclase/examen/views/";
 

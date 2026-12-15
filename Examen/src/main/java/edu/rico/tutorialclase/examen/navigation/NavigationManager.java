@@ -17,7 +17,7 @@ public class NavigationManager {
         this.stage = stage;
     }
 
-    private void navegarA(ViewType destino) {
+    public void navegarA(ViewType destino) {
         URL url = NavigationManager.class.getResource(destino.getRutaFXML());
 
         try {
