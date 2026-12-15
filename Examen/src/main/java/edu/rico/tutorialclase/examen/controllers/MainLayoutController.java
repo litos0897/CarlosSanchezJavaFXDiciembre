@@ -1,4 +1,16 @@
 package edu.rico.tutorialclase.examen.controllers;
 
-public class MainLayoutController {
+import edu.rico.tutorialclase.examen.navigation.NavigationAware;
+import edu.rico.tutorialclase.examen.navigation.NavigationManager;
+import javafx.scene.layout.BorderPane;
+
+public class MainLayoutController implements NavigationAware {
+
+    private NavigationManager navigationManager;
+
+    private BorderPane layoutPrincipal;
+
+    public MainLayoutController(BorderPane layoutPrincipal) {
+        this.layoutPrincipal = layoutPrincipal;
+    }
 }

@@ -12,6 +12,7 @@ public enum ViewType {
     }
 
     private String archivoFXML;
+    private String titulo;
 
 
     public String getRutaFXML(){
@@ -19,4 +20,7 @@ public enum ViewType {
 
     }
 
+    public String getTitulo() {
+        return titulo;
+    }
 }
