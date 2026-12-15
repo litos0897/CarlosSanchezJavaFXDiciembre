@@ -2,6 +2,8 @@ package edu.rico.tutorialclase.examen.controllers;
 
 import edu.rico.tutorialclase.examen.navigation.NavigationAware;
 import edu.rico.tutorialclase.examen.navigation.NavigationManager;
+import edu.rico.tutorialclase.examen.navigation.ViewType;
+import javafx.fxml.FXML;
 import javafx.scene.layout.BorderPane;
 
 public class MainLayoutController implements NavigationAware {
@@ -17,5 +19,10 @@ public class MainLayoutController implements NavigationAware {
     @Override
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
+    }
+
+    @FXML
+    private void onCerrarSesion(){
+        navigationManager.navegarA(ViewType.LOGIN);
     }
 }

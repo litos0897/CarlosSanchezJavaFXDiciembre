@@ -17,7 +17,6 @@ public enum ViewType {
 
     public String getRutaFXML(){
         return BASE_VISTAS+archivoFXML;
-
     }
 
     public String getTitulo() {

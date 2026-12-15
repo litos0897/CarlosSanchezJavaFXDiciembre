@@ -19,17 +19,16 @@ public class App extends Application {
         BorderPane raiz = loader.load();
 
         MainLayoutController mainController = loader.getController();
-        NavigationManager manager=new NavigationManager(raiz, stage);
+        NavigationManager manager = new NavigationManager(raiz, stage);
         mainController.setNavigationManager(manager);
 
         manager.navegarA(ViewType.LOGIN);
-
-
-        Scene scene =new Scene(raiz, 400, 600);
+        
+        Scene scene = new Scene(raiz, 400, 600);
         stage.setScene(scene);
         stage.show();
     }
-}
 
-public static void main(String[] args) {
+    public static void main(String[] args) {
+    }
 }

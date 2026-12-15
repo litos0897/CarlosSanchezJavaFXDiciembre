@@ -4,5 +4,7 @@ module edu.rico.tutorialclase.examen {
 
 
     opens edu.rico.tutorialclase.examen to javafx.fxml;
+    opens edu.rico.tutorialclase.examen.controllers to javafx.fxml;
+
     exports edu.rico.tutorialclase.examen;
 }

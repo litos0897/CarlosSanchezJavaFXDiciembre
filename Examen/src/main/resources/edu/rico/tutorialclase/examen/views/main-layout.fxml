@@ -16,16 +16,9 @@
                 <Insets top="10" left="10" right="10" bottom="10"/>
             </padding>
             <Label text="Portal de acceso"/>
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Cerrar Sesión" onAction="#onCerrarSesion"/>
+            </HBox>
         </VBox>
     </top>
-    <center>
-        <VBox spacing="10" alignment="CENTER">
-            <padding>
-                <Insets top="10" left="10" right="10" bottom="10"/>
-            </padding>
-            <Button text="Cerrar Sesión" onAction="#onCerrarSesion"/>
-        </VBox>
-    </center>
-
-
 </BorderPane>

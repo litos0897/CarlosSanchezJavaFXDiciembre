@@ -5,7 +5,6 @@ import edu.rico.tutorialclase.examen.navigation.NavigationManager;
 import edu.rico.tutorialclase.examen.navigation.ViewType;
 import javafx.fxml.FXML;
 
-import static edu.rico.tutorialclase.examen.navigation.ViewType.BIENVENIDO;
 
 public class LoginController implements NavigationAware {
 
@@ -18,7 +17,7 @@ public class LoginController implements NavigationAware {
 
     @FXML
     private void onEntrar(){
-        navigationManager.navegarA(ViewType BIENVENIDO);
+        navigationManager.navegarA(ViewType.BIENVENIDO);
 
 
     }
