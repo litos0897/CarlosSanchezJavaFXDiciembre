@@ -19,7 +19,6 @@ public class LoginController implements NavigationAware {
     private void onEntrar(){
         navigationManager.navegarA(ViewType.BIENVENIDO);
 
-
     }
 
 }

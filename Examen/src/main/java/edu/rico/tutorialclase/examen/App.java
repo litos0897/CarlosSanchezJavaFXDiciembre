@@ -15,7 +15,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader loader = new FXMLLoader(App.class.getResource("/edu/rico/tutorialclase/examen/controllers/MainLayoutCOntroller/"));
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("/edu/rico/tutorialclase/examen/views/main-layout.fxml/"));
         BorderPane raiz = loader.load();
 
         MainLayoutController mainController = loader.getController();
@@ -23,12 +23,11 @@ public class App extends Application {
         mainController.setNavigationManager(manager);
 
         manager.navegarA(ViewType.LOGIN);
-        
+
         Scene scene = new Scene(raiz, 400, 600);
         stage.setScene(scene);
         stage.show();
     }
 
-    public static void main(String[] args) {
-    }
+    public static void main(String[] args) {}
 }

@@ -12,6 +12,4 @@ public class BienvenidaController implements NavigationAware {
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
-
-
 }
